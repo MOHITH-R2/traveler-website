@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Top Restaurants in India</title>
+  <style>
+    body {
+      font-family: 'Segoe UI', sans-serif;
+      margin: 0;
+      padding: 20px;
+      background: #f1f8e9;
+      color: #333;
+    }
+
+    h1 {
+      text-align: center;
+      color: #33691e;
+      margin-bottom: 10px;
+    }
+
+    p.subhead {
+      text-align: center;
+      color: #4e6e3c;
+      font-size: 1rem;
+      margin-bottom: 30px;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 20px;
+    }
+
+    .card {
+      background: white;
+      border-radius: 12px;
+      box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+      overflow: hidden;
+      transition: transform 0.2s ease;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .card:hover {
+      transform: scale(1.02);
+    }
+
+    .card img {
+      width: 100%;
+      height: 180px;
+      object-fit: cover;
+    }
+
+    .card-body {
+      padding: 16px 20px 20px;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+
+    .card-body h3 {
+      margin: 0;
+      color: #2e7d32;
+      font-size: 1.2rem;
+    }
+
+    .desc {
+      font-size: 14px;
+      color: #555;
+      margin: 5px 0;
+    }
+
+    .info {
+      font-size: 13px;
+      color: #666;
+      line-height: 1.4;
+    }
+
+    .tag {
+      display: inline-block;
+      background-color: #e8f5e9;
+      color: #388e3c;
+      font-size: 12px;
+      padding: 4px 8px;
+      border-radius: 5px;
+      margin-top: 6px;
+      width: fit-content;
+    }
+
+    a.back {
+      display: block;
+      margin: 40px auto 0;
+      text-align: center;
+      background: #2e7d32;
+      color: white;
+      text-decoration: none;
+      padding: 12px 24px;
+      width: fit-content;
+      border-radius: 8px;
+      font-weight: bold;
+    }
+
+    a.back:hover {
+      background: #1b5e20;
+    }
+  </style>
+</head>
+
+<body>
+  <h1>🍽️ Top Restaurants in India</h1>
+  <p class="subhead">Savor the flavors of India — handpicked restaurants from vibrant destinations</p>
+
+  <div class="grid">
+
+    <div class="card">
+      <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQgCtcFGquaPkOpH97FJhVElQWgiD2-kKMAyw&s" alt="Kerala">
+      <div class="card-body">
+        <h3>Malabar Junction – Kerala</h3>
+        <p class="desc">Traditional Kerala flavors with fresh seafood in a colonial ambiance.</p>
+        <p class="info"><strong>Address:</strong> 1/268 Parade Road, Fort Kochi, Kochi, Kerala</p>
+        <span class="tag">Non-Veg</span>
+      </div>
+    </div>
+
+    <div class="card">
+      <img src="https://media-cdn.tripadvisor.com/media/photo-s/17/8c/02/23/gunpowder-assagaon-goa.jpg" alt="Goa">
+      <div class="card-body">
+        <h3>Gunpowder – Goa</h3>
+        <p class="desc">South Indian delicacies in a breezy garden setting with great cocktails.</p>
+        <p class="info"><strong>Address:</strong> No. 6, Anjuna Mapusa Rd, Assagao, Goa</p>
+        <span class="tag">Non-Veg</span>
+      </div>
+    </div>
+
+    <div class="card">
+      <img src="https://b.zmtcdn.com/data/reviews_photos/5a0/2a6c13811760ab95ff78290b67cfb5a0_1476996714.jpg" alt="Agra">
+      <div class="card-body">
+        <h3>Peshawri – Agra</h3>
+        <p class="desc">Iconic tandoori cuisine with rustic charm near the Taj Mahal.</p>
+        <p class="info"><strong>Address:</strong> ITC Mughal, Fatehabad Road, Tajganj, Agra</p>
+        <span class="tag">Non-Veg</span>
+      </div>
+    </div>
+
+    <div class="card">
+      <img src="https://b.zmtcdn.com/data/pictures/1/100001/adf9ec73c9cfe335a5cf9b7b329453ed.jpg" alt="Jaipur">
+      <div class="card-body">
+        <h3>1135 AD – Jaipur</h3>
+        <p class="desc">Royal dining experience inside Amber Fort with Rajasthani cuisine.</p>
+        <p class="info"><strong>Address:</strong> Amber Fort, Jaipur, Rajasthan</p>
+        <span class="tag">Veg & Non-Veg</span>
+      </div>
+    </div>
+
+    <div class="card">
+      <img src="https://content.jdmagicbox.com/comp/mysore/g7/0821px821.x821.121213193039.c9g7/catalogue/hotel-rrr-mysore-mysore-1hqgld5j00.jpg" alt="Mysore">
+      <div class="card-body">
+        <h3>Hotel RRR – Mysore</h3>
+        <p class="desc">Local favorite known for simple yet delicious South Indian vegetarian meals.</p>
+        <p class="info"><strong>Address:</strong> Gandhi Square, Mysore, Karnataka</p>
+        <span class="tag">Pure Veg</span>
+      </div>
+    </div>
+
+  </div>
+
+  <a class="back" href="index.html">← Back to Home</a>
+</body>
+
+</html>

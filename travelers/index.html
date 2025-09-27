@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <title>TravelGo - Explore the World</title>
+  <!-- Font Awesome -->
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Segoe UI', sans-serif;
+      background-image: url(../back-ground.jpg);
+      background-size: cover;
+      background-position: center;
+      background-attachment: fixed;
+      color: #333;
+    }
+
+
+    nav {
+      background: rgba(0, 0, 0, 0.6);
+      /* Adding transparency to make it blend with background */
+      padding: 1rem 2rem;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+    }
+
+
+    nav .logo {
+      font-size: 1.5rem;
+      font-weight: bold;
+      color: #fff;
+    }
+
+    nav a {
+      color: #fff;
+      text-decoration: none;
+      margin-left: 1.5rem;
+      font-weight: 500;
+    }
+
+    .hero {
+      background-image: url(../back-ground.jpg);
+      background-size:cover;
+      background-position: center;
+      background-attachment: fixed;
+      height: 100vh;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      color: white;
+      text-shadow: 2px 2px 8px rgba(0, 0, 0, 0.7);
+      position: relative;
+    }
+
+    .hero h1 {
+      font-size: 3.5rem;
+      animation: fadeIn 1s ease-in-out;
+    }
+
+    @keyframes fadeIn {
+      from {
+        opacity: 0;
+        transform: translateY(-20px);
+      }
+
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    .search-box {
+      margin-top: 2rem;
+      position: relative;
+      z-index: 10;
+    }
+
+    .search-box input[type="text"] {
+      padding: 0.6rem 1rem;
+      border: none;
+      border-radius: 2rem;
+      outline: none;
+      width: 250px;
+      backdrop-filter: blur(8px);
+      background: rgba(255, 255, 255, 0.15);
+      color: white;
+      font-size: 1rem;
+      transition: all 0.3s ease;
+      box-shadow: 0 4px 30px rgba(0, 0, 0, 0.1);
+    }
+
+    .search-box input[type="text"]::placeholder {
+      color: #ddd;
+      font-weight: 400;
+    }
+
+    .search-box input[type="text"]:focus {
+      background: rgba(255, 255, 255, 0.25);
+      box-shadow: 0 0 10px rgba(255, 255, 255, 0.3);
+    }
+
+    .search-box button {
+      padding: 0.6rem 1.2rem;
+      border: none;
+      background: linear-gradient(to right, #667eea, #764ba2);
+      color: white;
+      border-radius: 2rem;
+      margin-left: 0.5rem;
+      cursor: pointer;
+      transition: background 0.3s ease;
+      font-weight: 500;
+      box-shadow: 0 4px 20px rgba(118, 75, 162, 0.3);
+    }
+
+    .search-box button:hover {
+      background: linear-gradient(to right, #5a67d8, #6b46c1);
+    }
+
+    .cards {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 2rem;
+      margin-top: 2rem;
+    }
+
+    .card {
+      background: white;
+      border-radius: 15px;
+      box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+      width: 280px;
+      transition: transform 0.3s, box-shadow 0.3s;
+      overflow: hidden;
+    }
+
+    .card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+    }
+
+    .card img {
+      width: 100%;
+      height: 180px;
+      object-fit: cover;
+    }
+
+    .card-body {
+      padding: 1rem;
+    }
+
+    .card-body h3 {
+      margin-bottom: 0.5rem;
+      color: #333;
+    }
+
+    .card-body p {
+      color: #555;
+    }
+
+    footer {
+      background: rgba(0, 0, 0, 0.7);
+      /* Adding transparency to footer to blend with background */
+      color: white;
+      text-align: center;
+      padding: 1rem;
+      margin-top: 2rem;
+      font-weight: 500;
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- Navbar -->
+  <nav>
+    <div class="logo">TravelGo</div>
+    <div>
+      <a href="home.html">Home</a>
+      <a href="destination.html">Destinations</a>
+      <a href="restuarant.html">Restuarants</a>
+      <a href="contact.html">Contact</a>
+    </div>
+  </nav>
+
+  <!-- Hero -->
+  <div class="hero">
+    <h1>Explore the World with TravelGo</h1>
+    <div class="search-box">
+      <form id="searchForm">
+        <input type="text" id="searchInput" placeholder="Search destination..." required />
+      </form>
+    </div>
+  </div>
+
+
+  <!-- Footer -->
+  <footer>
+    &copy; 2025 TravelGo. All rights reserved.
+  </footer>
+
+  <!-- JavaScript -->
+  <script>
+    const destination = [
+      {
+        name: "karnataka",
+        desc: "City of Love with stunning architecture.",
+        image: src = "karnataka.jpg"
+      },
+      {
+        name: "kerala",
+        desc: "Relax on beaches and explore nature.",
+        image: src = "kerala.webp"
+      },
+      {
+        name: "jammu and kashmir",
+        desc: "experience the breathtaking nature",
+        image: src = "j&n.jpg"
+      },
+      {
+        name: "kanyakumari",
+        desc: "Blend of tradition and nature.",
+        image: src = "kanyakumari.jpg"
+      },
+      {
+        name: "chirapunji",
+        desc: "The land of high rain in India.",
+        image: src = "chirapunji.jpg"
+      },
+      {
+        name: "varanasi",
+        desc: "City of Love with stunning architecture.",
+        image: src = "https://s7ap1.scene7.com/is/image/incredibleindia/manikarnika-ghat-city-hero?qlt=82&ts=1727959374496"
+      }
+    ];
+
+    const container = document.getElementById("destination-cards");
+    const searchInput = document.getElementById("search");
+
+    function displayCards(data) {
+      container.innerHTML = "";
+      data.forEach(dest => {
+        const card = document.createElement("div");
+        card.className = "card";
+        card.innerHTML = `
+          <img src="${dest.image}" alt="${dest.name}">
+          <div class="card-body">
+            <h3>${dest.name}</h3>
+            <p>${dest.desc}</p>
+          </div>
+        `;
+        container.appendChild(card);
+      });
+    }
+
+    searchInput.addEventListener("input", () => {
+      const value = searchInput.value.toLowerCase();
+      const filtered = destination.filter(d => d.name.toLowerCase().includes(value));
+      displayCards(filtered);
+    });
+
+    // Initial load
+    displayCards(destination);
+  </script>
+  <script>
+    document.getElementById("searchForm").addEventListener("submit", function (e) {
+      e.preventDefault(); // Prevent page reload
+
+      const query = document.getElementById("searchInput").value.trim().toLowerCase();
+
+      // Example: mapping destinations to pages
+      const destination = {
+        "udaipur": "destination/udaipur.html",
+        "kerala": "destination/kerala.html",
+        "mysore": "destination/mysore.html",
+        "kanyakumari": "destination/kanyakumari.html",
+        "varanasi":"destination/varanasi.html",
+        "jaipur":"destination/jaipur.html",
+        "ladakh":"destination/ladakh.html",
+        "rishikesh":"destination/rishikesh.html",
+        "goa":"destination/goa.html",
+        "agra":"destination/agra.html",
+        "andaman":"destination/andaman.html",
+        "darjeeling":"destination/darjeeling.html"
+      };
+
+      if (destination[query]) {
+        window.location.href = destination[query]; // Redirect to matched destination
+      } else {
+        alert("Destination not found. Please try another.");
+      }
+    });
+  </script>
+
+</body>
+
+</html>
